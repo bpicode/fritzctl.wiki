@@ -1,4 +1,6 @@
 The API exposed by `fritzctl` allows us to easily write an exporter for the [Prometheus Monitoring System](https://prometheus.io).
+What follows shall be regarded as a proof-of-concept.
+The project [jayme-github/fritzbox_smarthome_exporter](https://github.com/jayme-github/fritzbox_smarthome_exporter) provides a more complete treatment than pursued here.
 
 ## Prerequisites and assumptions
 
